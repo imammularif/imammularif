@@ -1,45 +1,21 @@
+
 # 👋 Hi, I'm Imammul Arif
 
 ### Product Operations | Data Analyst | SQL Specialist
 
-I'm a Bachelor of Informatics graduate from Universitas Teknologi Yogyakarta with professional experience in **Product Operations, Application Support, Data Operations, and Incident Management** across fintech and telecommunications environments.
+I'm a Bachelor of Informatics graduate from Universitas Teknologi Yogyakarta with an interest in **product operations, data analytics, SQL, and application support**.
 
-I have worked at **PT Bank Raya Indonesia Tbk** and **PLN Icon Plus**, supporting business-critical applications, investigating operational issues, performing SQL-based data analysis, validating data, and coordinating with cross-functional teams to maintain service reliability.
+I enjoy working with data and technology to investigate problems, validate information, understand operational processes, and develop practical solutions. My technical interests include SQL, Python, relational databases, data processing, application monitoring, and reporting.
 
-My technical background includes SQL, Python, relational databases, data processing, operational reporting, application monitoring, and incident management.
+I'm particularly interested in connecting **data, technology, products, and business operations** to support better decisions and more reliable processes.
 
-I am particularly interested in connecting **data, technology, products, and business operations** to improve decision-making, operational efficiency, and overall product performance.
+## 🎯 Professional Focus
 
-### 🎯 Professional Focus
-
-- **Product Operations:** Product monitoring, incident management, operational analysis, and process improvement.
-- **Data Analytics:** Data exploration, data validation, data processing, reporting, and business insights.
-- **SQL & Database Operations:** SQL querying, data investigation, relational databases, and data integrity.
-- **Business & Technology:** Understanding business requirements and translating operational problems into practical technical solutions.
-- **Application Support:** Application monitoring, troubleshooting, problem investigation, and service reliability.
-
-My long-term goal is to grow into a well-rounded technology professional, continuously strengthen my technical and analytical capabilities, and contribute to a stable, collaborative, and professional working environment.
-
----
-
-## 💼 Professional Experience
-
-| Company | Position | Work Location | Period |
-| :--- | :--- | :--- | :--- |
-| **PT Bank Raya Indonesia Tbk** | Digital Problem Management – Digital Operations (Middle / L2 Support) | Menara BRILiaN, South Jakarta | Jun 2026 – Sep 2026 |
-| **PLN Icon Plus** | Technical Support (Junior / L1 Support) | Menara Jamsostek Selatan, South Jakarta | Nov 2023 – Dec 2024 |
-
-### Key Professional Experience
-
-- Managed application incidents and supported operational problem resolution.
-- Investigated digital banking and telecommunications service issues.
-- Performed SQL-based data investigation, validation, and troubleshooting.
-- Monitored application performance and operational activities.
-- Prepared incident documentation, reports, and technical findings.
-- Coordinated with internal teams and external partners to support service continuity.
-- Worked with transaction-related systems, including BI-FAST, QRIS, transfers, and digital savings operations.
-
----
+- **Product Operations:** Product monitoring, operational analysis, incident management, and process improvement.
+- **Data Analytics:** Data exploration, data cleaning, data validation, processing, and reporting.
+- **SQL & Database Operations:** SQL querying, relational databases, data investigation, and data integrity.
+- **Application Support:** Application monitoring, troubleshooting, and problem investigation.
+- **Business & Technology:** Understanding operational needs and translating problems into practical technical solutions.
 
 ## 🛠️ Technical Skills
 
@@ -51,7 +27,6 @@ My long-term goal is to grow into a well-rounded technology professional, contin
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ### 📊 Data Analytics & Processing
 
@@ -116,8 +91,6 @@ My long-term goal is to grow into a well-rounded technology professional, contin
 ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
----
-
 ## ⭐ Featured Projects
 
 | Project | Description | Tech Stack |
@@ -127,17 +100,13 @@ My long-term goal is to grow into a well-rounded technology professional, contin
 | ⚙️ **[Data Preprocessing Pipeline](https://github.com/imammularif/Data-Preprocessing-Pipeline)** | ETL pipeline covering data cleaning, transformation, validation, and loading. | Python, Pandas, SQLite, GCP |
 | 🎯 **[Smart Attendance System](https://github.com/imammularif/SMART-ABSENSI-WITH-FACE-RECOGNITION-LBPH-USING-PYTHON)** | Undergraduate thesis project implementing face recognition for attendance management. | Python, OpenCV, Tkinter, Pandas |
 | 📸 **[Natural Image Classification](https://github.com/imammularif/natural-image-classification)** | Image classification model using convolutional neural networks. | Python, TensorFlow, Keras |
-| 🌐 **[Personal Portfolio 2.0](https://github.com/imammularif/portfolio-V2.0)** | Personal portfolio showcasing professional background, technical capabilities, and projects. | HTML, CSS, JavaScript |
-
----
+| 🌐 **[Personal Portfolio 2.0](https://github.com/imammularif/portfolio-V2.0)** | Personal portfolio showcasing technical interests, capabilities, and projects. | HTML, CSS, JavaScript |
 
 ## 📊 GitHub Statistics
 
 <div align="left">
   <img src="https://streak-stats.demolab.com?user=imammularif&theme=tokyonight" alt="GitHub Streak" height="180px"/>
 </div>
-
----
 
 ## 🎓 Education
 
@@ -148,27 +117,6 @@ My long-term goal is to grow into a well-rounded technology professional, contin
 - Academic Concentration: Intelligent Systems
 - Undergraduate Thesis: Smart Attendance System Using LBPH Face Recognition with Python.
 - Graduation: July 2023.
-
----
-
-## 📜 Certifications & Professional Development
-
-| Category | Certification / Course | Organization | Year |
-| :--- | :--- | :--- | :--- |
-| Microsoft & Data | Microsoft Office Specialist: Word 2019 Associate | Microsoft | 2023 |
-| Data Engineering | Belajar Penerapan Data Science dengan Microsoft Fabric | Dicoding | 2026 |
-| Generative AI | Membangun Aplikasi Generative AI dengan Microsoft Azure | Dicoding | 2026 |
-| SQL | SQL Basic – Advanced | HackerRank | 2025 |
-| Data Analytics | Introduction to Data Analytics | RevoU | 2026 |
-| Data Science | Introduction to Data Science | DQLab | 2025 |
-| Artificial Intelligence | Introduction to Artificial Intelligence | IBM SkillsBuild | 2026 |
-| Generative AI | Introduction to Generative AI | IBM SkillsBuild | 2026 |
-| AI Ethics | AI Ethics | IBM SkillsBuild | 2026 |
-| Deep Learning | Deep Learning | IBM SkillsBuild | 2026 |
-| Software Engineering | Software Engineering Mini Course | RevoU | 2025 |
-| Cloud & Data | BigQuery, Data Warehouse & Cloud Security | Google Cloud / Dicoding | 2025 |
-
----
 
 ## 📬 Connect With Me
 
