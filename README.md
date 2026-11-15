@@ -3,11 +3,13 @@
 
 ### Product Operations | Data Analyst | SQL Specialist
 
-I'm a Bachelor of Informatics graduate from Universitas Teknologi Yogyakarta with an interest in **product operations, data analytics, SQL, and application support**.
+I'm Imammul Arif, a Bachelor of Informatics graduate from Universitas Teknologi Yogyakarta with 1.5+ years of professional experience in fintech and telecommunications.
 
-I enjoy working with data and technology to investigate problems, validate information, understand operational processes, and develop practical solutions. My technical interests include SQL, Python, relational databases, data processing, application monitoring, and reporting.
+My professional background includes digital product operations, data analysis, SQL-based data validation, incident management, application support, and operational process improvement.
 
-I'm particularly interested in connecting **data, technology, products, and business operations** to support better decisions and more reliable processes.
+I enjoy using data and technology to investigate problems, identify root causes, validate information, and develop practical solutions.
+
+My interests lie at the intersection of **product operations, data analytics, SQL, and business processes**, with a focus on improving operational efficiency and supporting data-driven decisions.
 
 ## 🎯 Professional Focus
 
@@ -95,7 +97,7 @@ I'm particularly interested in connecting **data, technology, products, and busi
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 🎮 **[TopUpKu](https://github.com/imammularif/topupku)** | Game top-up website prototype featuring game catalogs, order management, checkout, order history, and email-based OTP order recovery. | Next.js, TypeScript, Supabase, PostgreSQL, Resend |
+| 🎮 **[TopUpKu](https://github.com/imammularif/topupku)** | Game top-up e-commerce functional prototype featuring game catalogs, account details input, product selection, checkout, order management, order history, and email-based OTP order recovery. Development Status: On Hiatus. | Next.js, TypeScript, Supabase, PostgreSQL, Resend |
 | 📊 **[YouTube Analytics Dashboard](https://github.com/imammularif/Most-popular-1000-Youtube-videos)** | Interactive dashboard exploring trends, engagement, and performance metrics from 1,000 popular YouTube videos. | Looker Studio, Data Visualization, CSV |
 | ⚙️ **[Data Preprocessing Pipeline](https://github.com/imammularif/Data-Preprocessing-Pipeline)** | ETL pipeline covering data cleaning, transformation, validation, and loading. | Python, Pandas, SQLite, GCP |
 | 🎯 **[Smart Attendance System](https://github.com/imammularif/SMART-ABSENSI-WITH-FACE-RECOGNITION-LBPH-USING-PYTHON)** | Undergraduate thesis project implementing face recognition for attendance management. | Python, OpenCV, Tkinter, Pandas |
