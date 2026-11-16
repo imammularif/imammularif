@@ -125,8 +125,8 @@ My interests lie at the intersection of **product operations, data analytics, SQ
 **Science Program (Natural Sciences)** | 2017 – 2019
 
 - Academic Concentration: Natural Sciences
-- Primary Focus: Mathematics
-- Secondary Focus: Physics
+- Primary Focus: Physics
+- Secondary Focus: Mathematics
 
 ## 📬 Connect With Me
 
