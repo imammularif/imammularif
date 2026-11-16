@@ -120,6 +120,14 @@ My interests lie at the intersection of **product operations, data analytics, SQ
 - Undergraduate Thesis: Smart Attendance System Using LBPH Face Recognition with Python.
 - Graduation: July 2023.
 
+### Senior High School (SMA)
+
+**Science Program (Natural Sciences)** | 2017 – 2019
+
+- Academic Concentration: Natural Sciences
+- Primary Focus: Mathematics
+- Secondary Focus: Physics
+
 ## 📬 Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/imammularif/)
