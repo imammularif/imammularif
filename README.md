@@ -118,16 +118,8 @@ My interests lie at the intersection of **product operations, data analytics, SQ
 
 - Academic Concentration: Intelligent Systems
 - Undergraduate Thesis: Smart Attendance System Using LBPH Face Recognition with Python.
-- Community Service: Introduction to Digital Marketing to Foster Entrepreneurial Mindset in Grogol Tourism Village Community (Community Service Informatics D).
 - Graduation: July 2023.
 
-### Senior High School (SMA)
-
-**Science Program (Natural Sciences)** | 2017 – 2019
-
-- Academic Concentration: Natural Sciences
-- Primary Focus: Physics
-- Secondary Focus: Mathematics.
 
 ## 📬 Connect With Me
 
