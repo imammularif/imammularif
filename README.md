@@ -1,135 +1,50 @@
+# Hi, I'm Imammul Arif
 
-# 👋 Hi, I'm Imammul Arif
+### Product Operations | Data Operations | SQL
 
-### Product Operations | Data Analyst | SQL Specialist
+I am a Product Operations and Data Operations professional with 1.5+ years of experience in fintech and telecommunications.
 
-I'm Imammul Arif, a Bachelor of Informatics graduate from Universitas Teknologi Yogyakarta with 1.5+ years of professional experience in fintech and telecommunications.
+My experience includes digital banking operations, payment transaction analysis, SQL-based data validation, incident and problem management, application support, and operational process improvement. I have handled 550+ technical and operational incidents with resolution rates above 95%.
 
-My professional background includes digital product operations, data analysis, SQL-based data validation, incident management, application support, and operational process improvement.
+I use data and technology to investigate issues, validate information, identify root causes, and improve operational processes.
 
-I enjoy using data and technology to investigate problems, identify root causes, validate information, and develop practical solutions.
+## Professional Focus
 
-My interests lie at the intersection of **product operations, data analytics, SQL, and business processes**, with a focus on improving operational efficiency and supporting data-driven decisions.
+- **Product & Data Operations** - Operational monitoring, data validation, incident investigation, and process improvement.
+- **Payment Operations** - QRIS, interbank transfers, e-wallet transactions, merchant settlements, and digital banking services.
+- **SQL & Data Validation** - Transaction checks, reconciliation, discrepancy investigation, reporting, and data integrity.
+- **Application Support** - Monitoring, troubleshooting, root cause analysis, and coordination with engineering teams and external partners.
 
-## 🎯 Professional Focus
+## Technical Skills
 
-- **Product Operations:** Product monitoring, operational analysis, incident management, and process improvement.
-- **Data Analytics:** Data exploration, data cleaning, data validation, processing, and reporting.
-- **SQL & Database Operations:** SQL querying, relational databases, data investigation, and data integrity.
-- **Application Support:** Application monitoring, troubleshooting, and problem investigation.
-- **Business & Technology:** Understanding operational needs and translating problems into practical technical solutions.
+**Data & Database**  
+SQL, PostgreSQL, Microsoft SQL Server, Python (Pandas), Microsoft Excel, Excel VBA, DBeaver
 
-## 🛠️ Technical Skills
+**Operations & Monitoring**  
+Grafana, Jira, Confluence, Incident Management, Problem Management, Root Cause Analysis, Data Reconciliation
 
-### 💻 Programming & Development
+**Additional Tools**  
+Git, GitHub, Jupyter Notebook, Looker Studio, Google Cloud
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### 📊 Data Analytics & Processing
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Data Analysis](https://img.shields.io/badge/Data_Analysis-1F6FEB?style=for-the-badge)
-![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-2E8B57?style=for-the-badge)
-![Data Validation](https://img.shields.io/badge/Data_Validation-2E8B57?style=for-the-badge)
-
-### 🗄️ Database & SQL
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-### ⚙️ Product Operations & Application Support
-
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
-![ITSM](https://img.shields.io/badge/ITSM-0A66C2?style=for-the-badge)
-![Incident Management](https://img.shields.io/badge/Incident_Management-DC3545?style=for-the-badge)
-![Problem Management](https://img.shields.io/badge/Problem_Management-6F42C1?style=for-the-badge)
-![Root Cause Analysis](https://img.shields.io/badge/Root_Cause_Analysis-198754?style=for-the-badge)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-### 📈 Business Intelligence & Reporting
-
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-### ☁️ Cloud & Data Engineering
-
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL_Pipelines-8A2BE2?style=for-the-badge)
-![Data Migration](https://img.shields.io/badge/Data_Migration-4682B4?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 🌐 Web Development & UI/UX
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-### 🤖 Artificial Intelligence & Machine Learning
-
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-6A5ACD?style=for-the-badge)
-
-### 🔧 Tools & Development Environment
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-## ⭐ Featured Projects
+## Featured Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 🎮 **[TopUpKu](https://github.com/imammularif/topupku)** | Game top-up e-commerce functional prototype featuring game catalogs, account details input, product selection, checkout, order management, order history, and email-based OTP order recovery. Development Status: On Hiatus. | Next.js, TypeScript, Supabase, PostgreSQL, Resend |
-| 📊 **[YouTube Analytics Dashboard](https://github.com/imammularif/Most-popular-1000-Youtube-videos)** | Interactive dashboard exploring trends, engagement, and performance metrics from 1,000 popular YouTube videos. | Looker Studio, Data Visualization, CSV |
-| ⚙️ **[Data Preprocessing Pipeline](https://github.com/imammularif/Data-Preprocessing-Pipeline)** | ETL pipeline covering data cleaning, transformation, validation, and loading. | Python, Pandas, SQLite, GCP |
-| 🎯 **[Smart Attendance System](https://github.com/imammularif/SMART-ABSENSI-WITH-FACE-RECOGNITION-LBPH-USING-PYTHON)** | Undergraduate thesis project implementing face recognition for attendance management. | Python, OpenCV, Tkinter, Pandas |
-| 📸 **[Natural Image Classification](https://github.com/imammularif/natural-image-classification)** | Image classification model using convolutional neural networks. | Python, TensorFlow, Keras |
-| 🌐 **[Personal Portfolio 2.0](https://github.com/imammularif/portfolio-V2.0)** | Personal portfolio showcasing technical interests, capabilities, and projects. | HTML, CSS, JavaScript |
+| [YouTube Analytics Dashboard](https://github.com/imammularif/Most-popular-1000-Youtube-videos) | Interactive dashboard analysing trends, engagement, and performance metrics from 1,000 popular YouTube videos. | Looker Studio, CSV, Data Visualisation |
+| [Data Preprocessing Pipeline](https://github.com/imammularif/Data-Preprocessing-Pipeline) | ETL pipeline for cleaning, transforming, validating, and loading data. | Python, Pandas, SQLite, Google Cloud |
+| [Smart Attendance System](https://github.com/imammularif/SMART-ABSENSI-WITH-FACE-RECOGNITION-LBPH-USING-PYTHON) | Undergraduate thesis project for face-recognition-based attendance management. | Python, OpenCV, Tkinter, Pandas |
+| [TopUpKu](https://github.com/imammularif/topupku) | Functional game top-up e-commerce prototype with product selection, checkout, order management, and email-based OTP recovery. | Next.js, TypeScript, Supabase, PostgreSQL |
+| [Personal Portfolio 2.0](https://github.com/imammularif/portfolio-V2.0) | Portfolio website presenting my projects, skills, and professional journey. | HTML, CSS, JavaScript |
 
-## 📊 GitHub Statistics
+## Education
 
-<div align="left">
-  <img src="https://streak-stats.demolab.com?user=imammularif&theme=tokyonight" alt="GitHub Streak" height="180px"/>
-</div>
+**Bachelor of Informatics**  
+Universitas Teknologi Yogyakarta, 2019-2023
 
-## 🎓 Education
+## Connect
 
-### Universitas Teknologi Yogyakarta
+- [LinkedIn](https://www.linkedin.com/in/imammularif/)
+- [Portfolio](https://imammularif.github.io/portfolio-V2.0/)
+- [Email](mailto:imammularif@gmail.com)
 
-**Bachelor of Informatics (S1 Informatika)** | 2019 – 2023
-
-- Academic Concentration: Intelligent Systems
-- Undergraduate Thesis: Smart Attendance System Using LBPH Face Recognition with Python.
-- Graduation: July 2023.
-
-
-## 📬 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/imammularif/)
-- 💻 [GitHub](https://github.com/imammularif)
-- 🌐 [Personal Portfolio](https://imammularif.github.io/portfolio-V2.0/)
-- 📧 [Email](mailto:imammularif@gmail.com)
-
----
-
-> **"Good data tells a story. Great data drives decisions."**
-
-*Building better solutions through data, technology, and continuous improvement.*
+> Building reliable operations and practical solutions through data, technology, and continuous improvement.
