@@ -33,7 +33,7 @@ Git, GitHub, Jupyter Notebook, Looker Studio, Google Cloud, Next.js, TypeScript,
 | [YouTube Analytics Dashboard](https://github.com/imammularif/Most-popular-1000-Youtube-videos) | Interactive dashboard analyzing trends, engagement, and performance metrics from 1,000 popular YouTube videos. | Looker Studio, CSV, Data Visualization |
 | [Data Preprocessing Pipeline](https://github.com/imammularif/Data-Preprocessing-Pipeline) | ETL pipeline for cleaning, transforming, validating, and loading data. | Python, Pandas, SQLite, Google Cloud |
 | [Smart Attendance System](https://github.com/imammularif/SMART-ABSENSI-WITH-FACE-RECOGNITION-LBPH-USING-PYTHON) | Undergraduate thesis project for face-recognition-based attendance management. | Python, OpenCV, Tkinter, Pandas |
-| [TopUpKu](https://github.com/imammularif/topupku) |A full-stack game top-up e-commerce prototype featuring game catalogs, user authentication, profile management, checkout, order history and management, Midtrans Sandbox payment integration, payment notifications, and email-based OTP order recovery. |
+| [TopUpKu](https://github.com/imammularif/topupku) | Full-stack game top-up e-commerce prototype featuring game catalogs, user authentication, profile management, checkout, order history and management, Midtrans Sandbox payment integration, payment notifications, and email-based OTP order recovery. | Next.js, TypeScript, React, Tailwind CSS, Supabase, PostgreSQL, Midtrans, Resend |
 | [Personal Portfolio 2.0](https://github.com/imammularif/portfolio-V2.0) | Personal portfolio website showcasing my projects, technical skills, and professional journey. | HTML, CSS, JavaScript |
 
 ## Education
