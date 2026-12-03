@@ -41,7 +41,7 @@ Git, GitHub, Jupyter Notebook, Looker Studio, Google Cloud, Next.js, TypeScript,
 | [Data Preprocessing Pipeline](https://github.com/imammularif/Data-Preprocessing-Pipeline) | ETL pipeline for cleaning, transforming, validating, and loading data. | Python, Pandas, SQLite, Google Cloud |
 | [Smart Attendance System](https://github.com/imammularif/SMART-ABSENSI-WITH-FACE-RECOGNITION-LBPH-USING-PYTHON) | Undergraduate thesis project for face-recognition-based attendance management. | Python, OpenCV, Tkinter, Pandas |
 | [TOPUPKU](https://github.com/imammularif/topupku) | Full-stack game top-up e-commerce prototype featuring game catalogs, authentication, profile management, checkout, order management, Midtrans Sandbox payment integration, payment notifications, and email-based OTP order recovery. | Next.js, TypeScript, React, Tailwind CSS, Supabase, PostgreSQL, Midtrans, Resend |
-| [Personal Portfolio 2.0](https://github.com/imammularif/portfolio-V2.0) | Interactive personal portfolio featuring a responsive design, dark/light themes, smooth animations, parallax scrolling, professional experience, project showcases, credentials, and an interactive Ask Me portfolio assistant. | React, Vite, JavaScript, CSS, Framer Motion, Lucide React |
+| [Imammul Arif - Personal Portfolio](https://github.com/imammularif/imammularif.github.io) | Interactive personal portfolio featuring a responsive design, dark/light themes, smooth animations, parallax scrolling, professional experience, project showcases, credentials, and an interactive Ask Me portfolio assistant. | React, Vite, JavaScript, CSS, Framer Motion, Lucide React |
 
 ## Education
 
