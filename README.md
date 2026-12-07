@@ -12,10 +12,10 @@ I leverage data and technology to investigate operational issues, validate infor
 
 ## Professional Focus
 
-- **Product & Data Operations** — Operational monitoring, data validation, incident investigation, and process improvement.
-- **Data Analysis & SQL** — Data exploration, transaction analysis, reconciliation, discrepancy investigation, and reporting.
-- **Payment Operations** — QRIS, BI-FAST, interbank transfers, e-wallet transactions, merchant reconciliation, and digital banking services.
-- **Application Support** — Application monitoring, troubleshooting, root cause analysis, and coordination with engineering teams and external partners.
+- **Product & Data Operations** - Operational monitoring, data validation, incident investigation, and process improvement.
+- **Data Analysis & SQL** - Data exploration, transaction analysis, reconciliation, discrepancy investigation, and reporting.
+- **Payment Operations** - QRIS, BI-FAST, interbank transfers, e-wallet transactions, merchant reconciliation, and digital banking services.
+- **Application Support** - Application monitoring, troubleshooting, root cause analysis, and coordination with engineering teams and external partners.
 
 ## Technical Skills
 
@@ -47,7 +47,7 @@ Git, GitHub, Jupyter Notebook, Looker Studio, Google Cloud, Next.js, TypeScript,
 
 **Bachelor of Informatics (S.Kom.)**  
 Universitas Teknologi Yogyakarta  
-September 2019 – July 2023  
+September 2019 - July 2023  
 GPA: 3.14/4.00  
 Concentration: Intelligent Systems (Sistem Cerdas)
 
