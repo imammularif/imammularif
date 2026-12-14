@@ -4,18 +4,18 @@
 
 I am a Product Operations and Data Operations professional with approximately **1.5 years of experience** across digital banking, payment operations, and technical support.
 
-My experience includes digital banking operations, payment transaction monitoring, incident and problem management, SQL-based data validation, transaction reconciliation, and operational troubleshooting. I have handled **550+ technical and operational incidents with an overall resolution rate above 95%**.
+Throughout my experience at **Bank Raya and PLN Icon Plus**, I have handled **550+ technical and operational incidents with an overall resolution rate above 95%**. I have also maintained over **99% reporting data accuracy** and reduced manual processing time by **20%** through SQL query preparation and process improvement.
 
-I leverage data and technology to investigate operational issues, validate information, identify root causes, and support reliable business operations. I am continuously strengthening my technical and analytical capabilities to deliver practical solutions and improve operational efficiency.
+My experience combines operational problem-solving, transaction monitoring, data validation, incident investigation, and technical support. I leverage data and technology to identify discrepancies, investigate operational issues, and support reliable business operations.
 
 ---
 
 ## Professional Focus
 
-- **Product & Data Operations** — Operational monitoring, data validation, incident investigation, reporting, and process improvement.
-- **Data Analysis & SQL** — Data exploration, transaction analysis, reconciliation, discrepancy investigation, and data validation.
-- **Payment Operations** — QRIS, BI-FAST, interbank transfers, e-wallet transactions, merchant settlements, and digital banking services.
-- **Application Support & IT Operations** — Application monitoring, technical troubleshooting, incident management, root cause analysis, and coordination with engineering teams and external partners.
+- **Product & Data Operations** - Operational monitoring, data validation, incident investigation, reporting, and business process improvement.
+- **Data Analysis & SQL** - Data exploration, transaction analysis, reconciliation, discrepancy investigation, and SQL query preparation.
+- **Digital Banking & Payment Operations** - QRIS, BI-FAST, Visa, interbank transfers, e-wallet transactions, merchant settlements, and settlement reporting.
+- **Application Support & IT Operations** - Application monitoring, technical troubleshooting, incident and problem management, root cause analysis, and coordination with engineering teams and external partners.
 
 ## Technical Skills
 
@@ -49,7 +49,7 @@ Git, GitHub, Jupyter Notebook, Looker Studio, Google Cloud, Next.js, TypeScript,
 
 **Bachelor of Informatics (S.Kom.)**  
 Universitas Teknologi Yogyakarta  
-September 2019 – July 2023  
+September 2019 - July 2023  
 GPA: 3.14/4.00  
 Concentration: Intelligent Systems (Sistem Cerdas)
 
